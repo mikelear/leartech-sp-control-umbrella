@@ -3,6 +3,7 @@ spControl:
     issuer: https://hydra-sp-infra.jx.leartech.com
 
   subscriptionApi: { enabled: true }
+  billingApi: { enabled: true }
 
 leartech-subscription-api:
   ingress:
@@ -50,3 +51,40 @@ leartech-subscription-api:
           enabled: true
           maxAttempts: 5
           initialDelay: 200ms
+
+
+leartech-billing-api:
+  ingress:
+    annotations: {}
+
+  config:
+    cluster: ""
+    logFormat: json
+
+  auth:
+    serverUrl: https://hydra-sp-infra.jx.leartech.com
+    audience: leartech-billing-service
+    extraAcceptedAudiences:
+    - https://leartech-mcp-servers-public-ship-proven.jx.leartech.com
+
+  database:
+    secretName: leartech-billing-api-db
+    secretKey: DATABASE_URL
+
+  migrations:
+    enabled: true
+
+  subscription:
+    clientSecretName: billing-api-internal-services
+    clientSecretKey: client-secret
+    clientId: billing-api-internal-services
+    hydraPublicUrl: https://hydra-sp-infra.jx.leartech.com
+    apiUrl: http://leartech-sp-control-umbrella-leartech-subscription-api.ship-proven.svc.cluster.local:8080
+    apiAudience: leartech-subscription-service
+
+  maestro:
+    baseURL: http://leartech-maestro-service.ship-proven.svc.cluster.local:5000
+    audience: leartech-maestro-service
+
+  cors:
+    allowedOrigins: []
