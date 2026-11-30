@@ -13,6 +13,6 @@ dependencies:
   repository: oci://us-central1-docker.pkg.dev/product-first/oci-charts
   condition: spControl.subscriptionApi.enabled
 - name: leartech-billing-api
-  version: 0.0.2
+  version: 0.0.3
   repository: oci://us-central1-docker.pkg.dev/product-first/oci-charts
   condition: spControl.billingApi.enabled
