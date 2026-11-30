@@ -86,5 +86,19 @@ leartech-billing-api:
     baseURL: http://leartech-maestro-service.ship-proven.svc.cluster.local:5000
     audience: leartech-maestro-service
 
+  maestro-event-registration:
+    enabled: true
+    name: leartech-billing-api
+    baseURL: http://leartech-sp-control-umbrella-leartech-billing-api.ship-proven.svc.cluster.local:8080
+    authentication:
+      strategy: internal
+    produces:
+      - name: billing.order.paid
+        annotationKeys:
+          - tenant
+          - order_id
+          - cluster_name
+          - plan_code
+
   cors:
     allowedOrigins: []
