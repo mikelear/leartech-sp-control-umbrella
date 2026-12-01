@@ -4,6 +4,7 @@ spControl:
 
   subscriptionApi: { enabled: true }
   billingApi: { enabled: true }
+  billingWeb: { enabled: true }
 
 leartech-subscription-api:
   ingress:
@@ -101,4 +102,20 @@ leartech-billing-api:
           - plan_code
 
   cors:
-    allowedOrigins: []
+    allowedOrigins:
+    - https://billing-ui-ship-proven.jx.leartech.com
+
+
+leartech-billing-web:
+  ingress:
+    annotations: {}
+  config:
+    api: https://billing-api-ship-proven.jx.leartech.com
+    auth:
+      clientId: frontend-services
+      authority: https://hydra-sp-infra.jx.leartech.com
+      scope: "openid profile email leartechapi offline"
+      audiences:
+      - leartech-billing-service
+    featureFlags:
+      hydra: true
