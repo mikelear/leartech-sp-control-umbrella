@@ -120,7 +120,7 @@ leartech-billing-web:
     auth:
       clientId: frontend-services
       authority: https://hydra-sp-infra.jx.leartech.com
-      scope: "openid profile email leartechapi offline"
+      scope: "openid profile email leartechapi offline leartechapi:billing:read leartechapi:billing:write leartechapi:subscriptions:read leartechapi:subscriptions:write"
       audiences:
       - leartech-billing-service
     featureFlags:
