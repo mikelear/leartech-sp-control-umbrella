@@ -75,6 +75,13 @@ leartech-billing-api:
   migrations:
     enabled: true
 
+  payment:
+    provider: stripe
+    stripe:
+      secretName: billing-stripe-keys
+      secretKey: secret-key
+      webhookSecretKey: webhook-secret
+
   subscription:
     clientSecretName: billing-api-internal-services
     clientSecretKey: client-secret
