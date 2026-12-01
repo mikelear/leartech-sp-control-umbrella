@@ -75,7 +75,6 @@ leartech-billing-api:
   migrations:
     enabled: true
 
-  # Stripe PSP; keys from the billing-stripe-keys ExternalSecret.
   payment:
     provider: stripe
     stripe:
