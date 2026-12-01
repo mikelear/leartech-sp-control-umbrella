@@ -102,8 +102,7 @@ leartech-billing-api:
           - plan_code
 
   cors:
-    allowedOrigins:
-    - https://billing-ui-ship-proven.jx.leartech.com
+    allowedOrigins: []
 
 
 leartech-billing-web:
