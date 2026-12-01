@@ -75,9 +75,7 @@ leartech-billing-api:
   migrations:
     enabled: true
 
-  # Real PSP for the control cluster: Stripe. Keys come from the billing-stripe-keys
-  # ExternalSecret (GSM -> ship-proven); a promotion-covered order still settles at £0
-  # with no Stripe call.
+  # Stripe PSP; keys from the billing-stripe-keys ExternalSecret.
   payment:
     provider: stripe
     stripe:
