@@ -4,9 +4,9 @@ dependencies:
   version: 0.0.6
 - name: leartech-billing-api
   repository: oci://us-central1-docker.pkg.dev/product-first/oci-charts
-  version: 0.0.5
+  version: 0.0.7
 - name: leartech-billing-web
   repository: oci://us-central1-docker.pkg.dev/product-first/oci-charts
-  version: 0.0.1
-digest: sha256:cf8ae536996fa7cc9cf35935d10587f2bc3fcc31c695dd762c1b9f5e517c3251
-generated: "2026-12-01T11:18:20.638184Z"
+  version: 0.0.3
+digest: sha256:f030658a1f2c96cc008df25be46ed08d5e8b11caea2593b85fe78689fc751cc7
+generated: "2026-12-01T14:35:02.309717947Z"
