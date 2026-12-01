@@ -123,5 +123,6 @@ leartech-billing-web:
       scope: "openid profile email leartechapi offline leartechapi:billing:read leartechapi:billing:write leartechapi:subscriptions:read leartechapi:subscriptions:write"
       audiences:
       - leartech-billing-service
+    stripePublishableKey: "pk_test_51Uc1TZFBbKpvLcogbSG2coQbmHonQxzjwd2efMmNUVfxlD11QA2s8IMWCnlyMNmxBYua3ip0tOihgnYMFt4JbyXU00Apo5AQzK"
     featureFlags:
       hydra: true
