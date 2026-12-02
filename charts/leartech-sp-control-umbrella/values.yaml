@@ -5,6 +5,7 @@ spControl:
   subscriptionApi: { enabled: true }
   billingApi: { enabled: true }
   billingWeb: { enabled: true }
+  clusterApi: { enabled: false }
 
 leartech-subscription-api:
   ingress:
@@ -126,3 +127,52 @@ leartech-billing-web:
     stripePublishableKey: "pk_test_51Uc1TZFBbKpvLcogbSG2coQbmHonQxzjwd2efMmNUVfxlD11QA2s8IMWCnlyMNmxBYua3ip0tOihgnYMFt4JbyXU00Apo5AQzK"
     featureFlags:
       hydra: true
+
+leartech-cluster-api:
+  ingress:
+    annotations: {}
+
+  config:
+    cluster: ""
+    logFormat: json
+
+  auth:
+    serverUrl: https://hydra-sp-infra.jx.leartech.com
+    audience: leartech-cluster-service
+    extraAcceptedAudiences:
+    - https://leartech-mcp-servers-public-ship-proven.jx.leartech.com
+
+  database:
+    secretName: leartech-cluster-api-db
+    secretKey: DATABASE_URL
+
+  migrations:
+    enabled: true
+
+  provisioning:
+    image: us-central1-docker.pkg.dev/product-first/oci/leartech-provisioner:0.56.4
+    serviceAccount: sp-provisioner
+    org: Ship-Proven
+    envFromSecret: ""
+
+  maestro:
+    baseURL: http://leartech-maestro-service.ship-proven.svc.cluster.local:5000
+    audience: leartech-maestro-service
+    clientSecretName: cluster-api-internal-services
+    clientSecretKey: client-secret
+    clientId: cluster-api-internal-services
+
+  maestro-event-registration:
+    enabled: true
+    name: leartech-cluster-api
+    baseURL: http://leartech-sp-control-umbrella-leartech-cluster-api.ship-proven.svc.cluster.local:8080
+    authentication:
+      strategy: internal
+    produces:
+      - name: cluster.status.changed
+        annotationKeys: [tenant, customer, cluster_name, project, domain, from, to, message, admin_address]
+      - name: cluster.step.settled
+        annotationKeys: [tenant, customer, cluster_name, project, step, script, action, probe_said, elapsed_ms, err, admin_address]
+
+  cors:
+    allowedOrigins: []
