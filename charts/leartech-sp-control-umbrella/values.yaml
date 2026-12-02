@@ -158,9 +158,6 @@ leartech-cluster-api:
   maestro:
     baseURL: http://leartech-maestro-service.ship-proven.svc.cluster.local:5000
     audience: leartech-maestro-service
-    clientSecretName: cluster-api-internal-services
-    clientSecretKey: client-secret
-    clientId: cluster-api-internal-services
 
   maestro-event-registration:
     enabled: true
