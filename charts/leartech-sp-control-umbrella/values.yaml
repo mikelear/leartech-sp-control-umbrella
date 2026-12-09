@@ -39,6 +39,10 @@ leartech-subscription-api:
   cors:
     allowedOrigins: []
 
+  maestro:
+    baseURL: http://leartech-maestro-service.ship-proven.svc.cluster.local:5000
+    audience: leartech-maestro-service
+
   maestro-event-registration:
     enabled: true
     name: leartech-subscription-api
