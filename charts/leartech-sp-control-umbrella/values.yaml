@@ -39,9 +39,7 @@ leartech-subscription-api:
   cors:
     allowedOrigins: []
 
-  # Announce subscription.promo.issued (the promo-issue email). Reuses the gateway
-  # s2s creds; the s2s client must be whitelisted to announce in Maestro's producer
-  # allow-list or the announce 403s.
+  # Announce subscription.promo.issued (the promo-issue email).
   maestro:
     baseURL: http://leartech-maestro-service.ship-proven.svc.cluster.local:5000
     audience: leartech-maestro-service
