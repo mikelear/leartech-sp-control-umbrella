@@ -1,15 +1,15 @@
 dependencies:
 - name: leartech-subscription-api
   repository: oci://us-central1-docker.pkg.dev/product-first/oci-charts
-  version: 0.0.8
+  version: 0.0.9
 - name: leartech-billing-api
   repository: oci://us-central1-docker.pkg.dev/product-first/oci-charts
-  version: 0.0.11
+  version: 0.0.12
 - name: leartech-billing-web
   repository: oci://us-central1-docker.pkg.dev/product-first/oci-charts
   version: 0.0.13
 - name: leartech-cluster-api
   repository: oci://us-central1-docker.pkg.dev/product-first/oci-charts
   version: 0.0.33
-digest: sha256:75c1850b8a619377e3cff044415f3c256f19b79cd3f0b5225fcabd0c7daa83ef
-generated: "2026-12-09T14:32:24.415284586Z"
+digest: sha256:aa564af5482efb15e2c78d05bd674922c41045ee814ceb488993d44617b0469b
+generated: "2026-12-09T15:06:41.117902041Z"
