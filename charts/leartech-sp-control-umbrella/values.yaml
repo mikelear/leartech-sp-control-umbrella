@@ -132,6 +132,13 @@ leartech-billing-web:
 leartech-cluster-api:
   ingress:
     annotations: {}
+  subscriptionApi:
+    url: ""
+    audience: leartech-subscription-service
+    clientSecretName: ""
+    clientSecretKey: client-secret
+    clientId: ""
+    hydraPublicUrl: https://hydra-sp-infra.jx.leartech.com
 
   config:
     cluster: ""
