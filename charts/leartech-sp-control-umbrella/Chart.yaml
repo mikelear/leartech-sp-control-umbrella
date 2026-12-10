@@ -9,7 +9,7 @@ appVersion: "0.1.0"
 
 dependencies:
 - name: leartech-subscription-api
-  version: 0.0.12
+  version: 0.0.13
   repository: oci://us-central1-docker.pkg.dev/product-first/oci-charts
   condition: spControl.subscriptionApi.enabled
 - name: leartech-billing-api
