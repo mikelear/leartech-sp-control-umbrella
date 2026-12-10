@@ -12,4 +12,4 @@ dependencies:
   repository: oci://us-central1-docker.pkg.dev/product-first/oci-charts
   version: 0.0.41
 digest: sha256:6b0aaf1047e9cc9d9b47347af6dc7a62b915fcafa14d31b9341a6ebfe2af3fb1
-generated: "2026-12-10T15:28:58.683267906Z"
+generated: "2026-12-10T15:37:11.530696Z"
