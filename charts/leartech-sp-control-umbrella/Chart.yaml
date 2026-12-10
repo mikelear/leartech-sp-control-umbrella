@@ -17,10 +17,10 @@ dependencies:
   repository: oci://us-central1-docker.pkg.dev/product-first/oci-charts
   condition: spControl.billingApi.enabled
 - name: leartech-billing-web
-  version: 0.0.15
+  version: 0.0.16
   repository: oci://us-central1-docker.pkg.dev/product-first/oci-charts
   condition: spControl.billingWeb.enabled
 - name: leartech-cluster-api
-  version: 0.0.37
+  version: 0.0.39
   repository: oci://us-central1-docker.pkg.dev/product-first/oci-charts
   condition: spControl.clusterApi.enabled
