@@ -133,11 +133,11 @@ leartech-cluster-api:
   ingress:
     annotations: {}
   subscriptionApi:
-    url: ""
+    url: http://leartech-sp-control-umbrella-leartech-subscription-api.ship-proven.svc.cluster.local:8080
     audience: leartech-subscription-service
-    clientSecretName: ""
+    clientSecretName: cluster-api-internal-services
     clientSecretKey: client-secret
-    clientId: ""
+    clientId: cluster-api-internal-services
     hydraPublicUrl: https://hydra-sp-infra.jx.leartech.com
 
   config:
