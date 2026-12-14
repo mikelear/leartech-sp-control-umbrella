@@ -10,6 +10,6 @@ dependencies:
   version: 0.0.25
 - name: leartech-cluster-api
   repository: oci://us-central1-docker.pkg.dev/product-first/oci-charts
-  version: 0.0.50
-digest: sha256:3a410d4b4b1af412d2fb5a81640e9eaf24593c60857f27d7ee8fe7102f04d8c5
-generated: "2026-12-14T16:35:25.414663118Z"
+  version: 0.0.51
+digest: sha256:d17ae701feafcd838abba48ce164a88571f7e45ad31c3a35956d3c13c2bfe9f5
+generated: "2026-12-14T17:25:31.494275Z"
