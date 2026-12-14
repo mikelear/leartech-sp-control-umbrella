@@ -139,6 +139,8 @@ leartech-cluster-api:
     clientSecretKey: client-secret
     clientId: cluster-api-internal-services
     hydraPublicUrl: https://hydra-sp-infra.jx.leartech.com
+  urls:
+    gitTokenSecretName: sp-provisioner-git
 
   config:
     cluster: ""
