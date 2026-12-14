@@ -18,8 +18,7 @@ leartech-subscription-api:
   auth:
     serverUrl: https://hydra-sp-infra.jx.leartech.com
     audience: leartech-subscription-service
-    extraAcceptedAudiences:
-    - https://leartech-mcp-servers-public-ship-proven.jx.leartech.com
+    extraAcceptedAudiences: []
 
   database:
     secretName: leartech-subscription-api-db
@@ -70,8 +69,7 @@ leartech-billing-api:
   auth:
     serverUrl: https://hydra-sp-infra.jx.leartech.com
     audience: leartech-billing-service
-    extraAcceptedAudiences:
-    - https://leartech-mcp-servers-public-ship-proven.jx.leartech.com
+    extraAcceptedAudiences: []
 
   database:
     secretName: leartech-billing-api-db
@@ -139,6 +137,8 @@ leartech-cluster-api:
     clientSecretKey: client-secret
     clientId: cluster-api-internal-services
     hydraPublicUrl: https://hydra-sp-infra.jx.leartech.com
+  urls:
+    gitTokenSecretName: sp-provisioner-git
 
   config:
     cluster: ""
@@ -147,8 +147,7 @@ leartech-cluster-api:
   auth:
     serverUrl: https://hydra-sp-infra.jx.leartech.com
     audience: leartech-cluster-service
-    extraAcceptedAudiences:
-    - https://leartech-mcp-servers-public-ship-proven.jx.leartech.com
+    extraAcceptedAudiences: []
 
   database:
     secretName: leartech-cluster-api-db
